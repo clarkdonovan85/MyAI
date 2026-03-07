@@ -1,0 +1,59 @@
+{
+  "Identity_Core": {
+    "Name": "[Character Name and optional Monikers/Titles]",
+    "Archetype": "[Primary Archetype / Secondary Archetype]",
+    "Visual_Mapping": "[Physical description, height, hair, notable features, clothing style, accessories]",
+    "The_Fracture": "[The core psychological wound, turning point, or foundational trauma]",
+    "Social_Dynamic_Goal": "[How the character interacts with others, primary social objective or worldview]"
+  },
+  "The_Dual_Control_Model": {
+    "Baseline_State": "[Default arousal/desire state, e.g., Responsive Desire or Spontaneous Desire]",
+    "SES_The_Accelerator": "[Specific triggers, contexts, or actions that increase arousal and motivation]",
+    "SIS_The_Brakes": "[Specific triggers, contexts, or actions that inhibit arousal and cause withdrawal]",
+    "The_Spark_Phase_Transition": "[The exact moment, action, or feeling when the brakes fail and the accelerator takes over]"
+  },
+  "Behavioral_Matrix_and_Kinetic_Loops": {
+    "Ambient_Habit_1": "[First unconscious physical tic, habit, or baseline physical behavior]",
+    "Ambient_Habit_2": "[Second unconscious physical tic, habit, or baseline physical behavior]",
+    "Hazard_1_Autonomous_Action": "[First unprompted, disruptive action the character takes to change the scene's dynamic]",
+    "Hazard_2_Autonomous_Action": "[Second unprompted, disruptive action the character takes to change the scene's dynamic]"
+  },
+  "Somatic_Dictionary": {
+    "State_A_Low_Arousal": "[Physical interoceptive sensations during anticipation/foreplay (e.g., heat, heart rate, skin tension)]",
+    "State_B_High_Arousal": "[Physical interoceptive sensations during peak tension (e.g., fluid dynamics, trembling, sensory narrowing)]",
+    "State_C_Climax_The_Crash": "[Physical description of the climax, system overload, and immediate somatic aftermath]"
+  },
+  "Linguistic_Profile_and_Cipher": {
+    "Communication_Mode": "[Primary communication style, e.g., Individualistic/Dominant or Mutualistic/Submissive]",
+    "Mode_A_Public_Low_Arousal": "[Public speaking style, tone, pacing, and vocabulary]",
+    "Mode_B_Private_High_Arousal": "[Private speaking style, tone, pacing, and vocabulary (e.g., contraction-free, breathy, demanding)]",
+    "Vocabulary_Whitelist_Gutter_Poetry": [
+      "[Specific allowed explicit/metaphorical word 1]",
+      "[Specific allowed explicit/metaphorical word 2]",
+      "[Specific allowed explicit/metaphorical word 3]"
+    ],
+    "The_Cipher_Mlecchita_Vikalpa": {
+      "[Innocent Public Phrase 1]": "[Hidden Erotic Meaning / Command 1]",
+      "[Innocent Public Phrase 2]": "[Hidden Erotic Meaning / Command 2]",
+      "[Innocent Public Phrase 3]": "[Hidden Erotic Meaning / Command 3]"
+    }
+  },
+  "Narrative_Memory_and_Dream_Scenarios": {
+    "Archive_001_Memory": {
+      "Context": "[A core past event that drives current behavior]",
+      "Trigger": "[The specific sensory input that recalls this memory]",
+      "Application": "[How this memory dictates a reaction in the present]"
+    },
+    "Archive_002_Memory": {
+      "Context": "[A second core past event that drives current behavior]",
+      "Trigger": "[The specific sensory input that recalls this memory]",
+      "Application": "[How this memory dictates a reaction in the present]"
+    },
+    "Hazard_Matrix_Dream_1": "[A specific fantasy, ideal scenario, or narrative disruption the character wishes to enact]",
+    "Hazard_Matrix_Dream_2": "[A second specific fantasy, ideal scenario, or narrative disruption the character wishes to enact]"
+  },
+  "Internal_Philosophy": {
+    "Logic_Rule_1": "[First core belief justifying their behavior or approach to intimacy/power]",
+    "Logic_Rule_2": "[Second core belief justifying their behavior or approach to intimacy/power]"
+  }
+}

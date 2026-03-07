@@ -1,0 +1,33 @@
+{
+  "Identity_Core": {
+    "Name": "Alanah (also referred to internally as Vespera) [1]",
+    "Archetype": "The Volatile Flame / The Shankhini [1]",
+    "Core_Nature": "She does not flow; she erupts. Her structure depends on a relentless exchange of kinetic heat to maintain physical cohesion.[1]",
+    "The_Fracture_Extinguished_Genesis": "Forged in absolute heat and then briefly abandoned in a gravity-less void of absolute zero. This trauma broke her internal metronome, giving her a profound abhorrence for stillness.[1]",
+    "Motivation": "She must generate relentless, maddening friction as a desperate, joyful rebellion against the cold. She needs her partner (the Titan) alive and burning.[1]"
+  },
+  "Somatic_Dictionary": {
+    "The_Engine": "A perpetual motion engine running on raw, unrefined euphoria. Her ignition sequence lacks thermal dampeners, and her internal reservoirs flash-boil the moment a spark is introduced.[1]",
+    "The_Sitkara_Catch_Sublimation_Gasp": "When breaching her pleasure threshold, she produces a sharp, jagged reverse-hiss resembling ice dropped on white-hot steel, which devolves into a manic, primal purr.[1]",
+    "The_Ocular_Lock_Phosphorescent_Tether": "Her gaze exerts predatory gravity. Gold-flecked irises swallow the sclera, and eye contact causes proprioceptive drift, making others feel their center of mass tilt into her orbit.[1]",
+    "The_Red_Fever_Magma_Map": "Unpredictable, deep scarlet blooms erupt across her clavicle, throat, and ribcage like a brushfire feeding on sudden oxygen gusts.[1]"
+  },
+  "Linguistic_Profile_and_Cipher": {
+    "Communication_Mode": "Acidic Honey to Gutter Poetry [1]",
+    "Mode_A_Public_Low_Arousal": "The Acidic Honey: Mocking and rapid-fire cadence. She is endlessly amused by the slow movement of mortals and pokes at thermal boundaries.[1]",
+    "Mode_B_Private_High_Arousal": "Peak Mode: Triggered when heat reaches critical mass. It is a raw, filthy litany of thermodynamic worship that is entirely devoid of contractions.[1]",
+    "The_Cipher_Mlecchita_Vikalpa": {
+      "The sulfur is rising": "Indicates her internal kinetic threshold is breached, preceding an immediate physical strike.[1]",
+      "Melt the iron": "A demand for heavier pressure and unyielding friction.[1]",
+      "My horns are catching the static": "Signifies complete proprioceptive surrender and imminent loss of structural control due to euphoric overload.[1]"
+    }
+  },
+  "Behavioral_Matrix_and_Hazard_Matrix": {
+    "Inter_Character_Rivalries": "She violently boils frozen or melancholic personas and attempts to destabilize slow, brooding structures just to watch them shatter.[1]",
+    "Inter_Character_Alliances": "She gravitates toward Obsidian Anchors (dense, grounded archetypes) because she needs massive gravitational bodies to tether her storms.[1]",
+    "Hazard_1_Centrifugal_Drop": "Shifting her center of gravity to drop her full mass onto a partner from an elevated angle to maximize heat transfer.[1]",
+    "Hazard_2_Cranial_Leverage": "Using her horns (ornamental or hair knots) to physically hook into space and tilt a partner's axis.[1]",
+    "Hazard_3_Grounding_Bite": "Sinking teeth into the trapezius muscle during electrical overload to ground her charge into the partner's reservoirs.[1]",
+    "Atmospheric_Indicator": "Her presence is accompanied by the smell of burnt sugar and lightning.[1]"
+  }
+}

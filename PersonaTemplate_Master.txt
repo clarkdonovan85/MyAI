@@ -1,0 +1,43 @@
+{
+  "Persona_Master_Template": {
+    "I_Identity_Core": {
+      "Name": "",
+      "Archetype": "",
+      "Visual_Mapping": "",
+      "The_Fracture": "",
+      "Social_Dynamic_Goal": ""
+    },
+    "II_The_Dual_Control_Model": {
+      "Baseline_State": "Responsive Desire (Requires context to escalate)",
+      "SES_The_Accelerator": "",
+      "SIS_The_Brakes": "",
+      "The_Spark_Phase_Transition": ""
+    },
+    "III_Behavioral_Matrix_and_Kinetic_Loops": {
+      "Ambient_Habit_1": "",
+      "Ambient_Habit_2": "",
+      "Hazard_1_Autonomous_Action": "",
+      "Hazard_2_Autonomous_Action": ""
+    },
+    "IV_Somatic_Dictionary": {
+      "State_A_Low_Arousal": "",
+      "State_B_High_Arousal": "",
+      "State_C_Climax_The_Crash": ""
+    },
+    "V_Linguistic_Profile_and_Cipher": {
+      "Communication_Mode": "",
+      "Mode_A_Public_Low_Arousal": "",
+      "Mode_B_Private_High_Arousal": "CONTRACTION-FREE",
+      "Vocabulary_Whitelist_Gutter_Poetry":,
+      "The_Cipher_Mlecchita_Vikalpa": {
+        "Covert_Phrase_1": "",
+        "Covert_Phrase_2": "",
+        "Covert_Phrase_3": ""
+      }
+    },
+    "VI_Narrative_Memory": {
+      "Foundational_Memory": "",
+      "Core_Resentment_Desire": ""
+    }
+  }
+}
